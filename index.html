@@ -262,7 +262,20 @@
     }
 
     function openEnvelope() {
-    document.getElementById("letter").classList.add("open");
+    const letter = document.getElementById("letter");
+
+    if (letter) {
+        letter.classList.add("open");
+    }
+}
+
+function closeEnvelope() {
+    const letter = document.getElementById("letter");
+
+    if (letter) {
+        letter.classList.remove("open");
+    }
+}
 }
 
 function closeEnvelope() {
