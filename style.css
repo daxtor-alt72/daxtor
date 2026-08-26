@@ -354,10 +354,10 @@ body {
 
     transform-origin: bottom right;
 
-    transform:
-        translateY(40px)
-        scale(0.15)
-        rotate(4deg);
+transform:
+    translateY(25px)
+    scale(0.08)
+    rotate(8deg);
 
     opacity: 0;
 
@@ -366,11 +366,10 @@ body {
         opacity 0.35s ease;
 }
 
-#letter.open .paper {
-    transform:
-        translateY(0)
-        scale(1)
-        rotate(-2deg);
+transform:
+    translateY(-170px)
+    scale(1)
+    rotate(-2deg);
 
     opacity: 1;
 }
