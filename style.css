@@ -245,70 +245,7 @@ body {
         width: 95px;
         height: 70px;
     }
-  }
-#letter {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 25px;
-    background: rgba(0, 0, 0, 0.78);
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
 }
-
-#letter.open {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-}
-
-.paper {
-    position: relative;
-    width: min(430px, 90vw);
-    min-height: 300px;
-    padding: 45px 30px;
-    background: #eee1bf;
-    color: #211a13;
-    box-shadow: 0 15px 45px #000;
-    transform: rotate(-1deg) scale(0.9);
-    transition: transform 0.3s ease;
-}
-
-#letter.open .paper {
-    transform: rotate(-1deg) scale(1);
-}
-
-.paper-title {
-    margin-bottom: 35px;
-    text-align: center;
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 6px;
-}
-
-.paper p {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    line-height: 1.6;
-}
-
-.paper-line {
-    height: 1px;
-    margin: 25px 0;
-    background: #8e8066;
-}
-
-.paper small {
-    font-family: Georgia, serif;
-    font-size: 14px;
-}
-
-.close-letter {
     position: absolute;
     top: 20px;
     right: 20px;
@@ -318,4 +255,71 @@ body {
     color: white;
     font-size: 25px;
     cursor: pointer;
+    }
+.envelope {
+    z-index: 150;
+}
+
+
+.paper {
+    position: absolute;
+    right: 13%;
+    bottom: 23%;
+    width: min(380px, 78vw);
+    min-height: 260px;
+    padding: 40px 28px;
+    background: #eee1bf;
+    color: #211a13;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+
+    transform-origin: bottom right;
+    transform: translateY(40px) scale(0.15) rotate(4deg);
+
+    opacity: 0;
+    transition:
+        transform 0.5s ease,
+        opacity 0.35s ease;
+}
+
+#letter.open .paper {
+    transform: translateY(0) scale(1) rotate(-2deg);
+    opacity: 1;
+}
+
+.paper-title {
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.paper p {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.paper-line {
+    height: 1px;
+    margin: 22px 0;
+    background: #8e8066;
+}
+
+.paper small {
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+.close-letter {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    z-index: 310;
+    border: 0;
+    background: transparent;
+    color: #222;
+    font-size: 24px;
+    cursor: pointer;
+    pointer-events: auto;
     }
