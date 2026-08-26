@@ -224,7 +224,25 @@
 
         <div class="phone" onclick="phoneClicked()"></div>
 
-        <div class="envelope" onclick="envelopeClicked()"></div>
+    <div class="envelope" onclick="openEnvelope()"></div>
+
+<div id="letter" class="letter">
+    <button class="close-letter" onclick="closeEnvelope()">✕</button>
+
+    <div class="paper">
+        <div class="paper-title">DAXTOR</div>
+
+        <p>
+            Kutasd fel DAXTOR eltitkolt TikTok-fiókját.
+        </p>
+
+        <div class="paper-line"></div>
+
+        <small>
+            A megtalált kódra még szükséged lesz.
+        </small>
+    </div>
+</div>
 
     </div>
 
@@ -243,8 +261,13 @@
         alert("A telefon 18%-on van. A telefon rendszere később készül el.");
     }
 
-    function envelopeClicked() {
-        alert("A borítékban később fontos nyom lesz.");
+    function openEnvelope() {
+    document.getElementById("letter").classList.add("open");
+}
+
+function closeEnvelope() {
+    document.getElementById("letter").classList.remove("open");
+}
     }
 
     function exitGame() {
